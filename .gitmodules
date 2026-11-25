@@ -1,0 +1,3 @@
+[submodule "vim/.config/vim"]
+	path = vim/.config/vim
+	url = git@github.com:taewoong2318/dotvim.git
