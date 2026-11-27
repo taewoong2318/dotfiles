@@ -36,3 +36,5 @@
     name = Taewoong Han
     email = taewoong@taewoong.me
     signingKey = ~/.ssh/id_ed25519.pub
+
+# vim: ft=gitconfig

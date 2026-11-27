@@ -8,4 +8,4 @@ Clone this repo to `~/dotfiles` or somewhere, then:
 
     cd ~/dotfiles
     git submodule update --init --recursive
-    stow <package>
+    stow --dotfiles <package>
